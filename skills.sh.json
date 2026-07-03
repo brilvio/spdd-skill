@@ -1,0 +1,24 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "SPDD Workflow",
+      "description": "Structured Prompt-Driven Development — from business requirements to implementation-ready prompts and code.",
+      "skills": [
+        "spdd-story",
+        "spdd-analysis",
+        "spdd-reasons-canvas",
+        "spdd-generate",
+        "spdd-sync",
+        "spdd-prompt-update"
+      ]
+    },
+    {
+      "title": "Testing",
+      "description": "Generate API test scripts for SPDD-generated endpoints.",
+      "skills": [
+        "spdd-api-test"
+      ]
+    }
+  ]
+}
